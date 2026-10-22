@@ -45,7 +45,7 @@ const translations = {
     research1: '✦ 机制设计 · 多智能体系统',
     research2: '✦ 大模型系统 · 网络优化',
     research3: '✦ 面向网络化与能源系统的 AI',
-    footer: '© 2026 叶文涛 · 本页面基于真实学术简历 | 更新于 2026年9月'
+    footer: '© 2026 叶文涛 · 本页面基于真实学术简历 | 更新于 2026年10月'
   },
   en: {
     name: 'Wentao Ye',
@@ -89,7 +89,7 @@ const translations = {
     research1: '✦ Mechanism Design · Multi-Agent Systems',
     research2: '✦ LLM Systems · Network Optimization',
     research3: '✦ AI for Networked and Energy Systems',
-    footer: '© 2026 Wentao Ye · Based on real academic CV | Updated September 2026'
+    footer: '© 2026 Wentao Ye · Based on real academic CV | Updated October 2026'
   }
 }
 
@@ -226,12 +226,17 @@ export default function Home() {
             <div className="pub-item">
               <div className="pub-authors">Ye, W., Song, Y., Luo, Y., Liu, B., Huang, J.</div>
               <div className="pub-title">Truthful Mechanism Design for Multi-LLM Multi-domain Recommender System.</div>
-              <div className="pub-venue">IEEE Transactions on Networking <span className="pub-status badge-working">Working paper</span></div>
+              <div className="pub-venue">IEEE/ACM Transactions on Networking <span className="pub-status badge-working">Working paper</span></div>
             </div>
             <div className="pub-item">
               <div className="pub-authors">Ye, W., & Huang, J.</div>
               <div className="pub-title">AdaWait: Adaptive Stopping for Quality-Latency-Optimized Asynchronous Token-Level LLM Ensembling.</div>
               <div className="pub-venue">AAAI 2027 <span className="pub-status badge-under-review">Under Review</span></div>
+            </div>
+            <div className="pub-item">
+              <div className="pub-authors">Ye, W., & Huang, J.</div>
+              <div className="pub-title">When to Stop: An Asynchronous Token-Level LLM Ensembling System.</div>
+              <div className="pub-venue">IEEE/ACM Transactions on Networking (ToN) <span className="pub-status badge-working">In Preparation</span></div>
             </div>
           </div>
 
