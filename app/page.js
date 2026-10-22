@@ -234,7 +234,7 @@ export default function Home() {
               <div className="pub-venue">AAAI 2027 <span className="pub-status badge-under-review">Under Review</span></div>
             </div>
             <div className="pub-item">
-              <div className="pub-authors">Ye, W., & Huang, J.</div>
+              <div className="pub-authors">Ye, W., Gagarina, U., & Huang, J.</div>
               <div className="pub-title">When to Stop: An Asynchronous Token-Level LLM Ensembling System.</div>
               <div className="pub-venue">IEEE/ACM Transactions on Networking (ToN) <span className="pub-status badge-working">In Preparation</span></div>
             </div>
