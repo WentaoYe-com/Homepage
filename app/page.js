@@ -202,26 +202,17 @@ export default function Home() {
             <div className="pub-item">
               <div className="pub-authors">Ye, W., Luo, Y., Liu, B., & Huang, J.</div>
               <div className="pub-title">Recruiting Heterogeneous Crowdsource Vehicles for Updating a High-Definition Map.</div>
-              <div className="pub-venue">WiOpt 2023, pp. 1-8, IEEE. <span className="pub-status badge-published">Published</span></div>
-              <div className="pub-links">
-                <a href="https://arxiv.org/abs/2603.27109" target="_blank" rel="noopener noreferrer">[PDF]</a>
-              </div>
+              <div className="pub-venue">WiOpt 2023, pp. 1-8, IEEE. <span className="pub-status badge-published">Published</span><span className="pub-links"><a href="https://arxiv.org/abs/2603.27109" target="_blank" rel="noopener noreferrer">[PDF]</a></span></div>
             </div>
             <div className="pub-item">
               <div className="pub-authors">Ye, W., Liu, B., Luo, Y., & Huang, J.</div>
               <div className="pub-title">Dual Role AoI-based Incentive Mechanism for HD Map Crowdsourcing.</div>
-              <div className="pub-venue">AAMAS 2024, pp. 2570-2572. <span className="pub-status badge-published">Published (Extended Abstract)</span></div>
-              <div className="pub-links">
-                <a href="https://arxiv.org/abs/2405.00353" target="_blank" rel="noopener noreferrer">[PDF]</a>
-              </div>
+              <div className="pub-venue">AAMAS 2024, pp. 2570-2572. <span className="pub-status badge-published">Published (Extended Abstract)</span><span className="pub-links"><a href="https://arxiv.org/abs/2405.00353" target="_blank" rel="noopener noreferrer">[PDF]</a></span></div>
             </div>
             <div className="pub-item">
               <div className="pub-authors">Ye, W., Liu, B., Luo, Y., Huang, J.</div>
               <div className="pub-title">Efficient and Cost-effective Vehicle Recruitment for HD Map Crowdsourcing.</div>
-              <div className="pub-venue">IEEE Transactions on Mobile Computing, 24(6), 7505-7518 (2025). <span className="pub-status badge-published">Published</span></div>
-              <div className="pub-links">
-                <a href="https://arxiv.org/abs/2603.27102" target="_blank" rel="noopener noreferrer">[PDF]</a>
-              </div>
+              <div className="pub-venue">IEEE Transactions on Mobile Computing, 24(6), 7505-7518 (2025). <span className="pub-status badge-published">Published</span><span className="pub-links"><a href="https://arxiv.org/abs/2603.27102" target="_blank" rel="noopener noreferrer">[PDF]</a></span></div>
             </div>
             <div className="pub-item">
               <div className="pub-authors">Ye, W., Luo, Y., Liu, B., Huang, J.</div>
@@ -249,10 +240,7 @@ export default function Home() {
             <div className="pub-item">
               <div className="pub-authors">Cai X., Ye, W., Meng Z., Cheng J., Dong K., Huang, J., Shen Z.</div>
               <div className="pub-title">LICA: A Multi-Agent Framework for Household Electricity Scheduling under Real-Time Pricing.</div>
-              <div className="pub-venue">Applied Energy (2026). <span className="pub-status badge-published">Published</span></div>
-              <div className="pub-links">
-                <a href="https://github.com/WentaoYe-com/AI4Energy_Intelligent_Electricity_Advisor" target="_blank" rel="noopener noreferrer">[GitHub]</a>
-              </div>
+              <div className="pub-venue">Applied Energy (2026). <span className="pub-status badge-published">Published</span><span className="pub-links"><a href="https://github.com/WentaoYe-com/AI4Energy_Intelligent_Electricity_Advisor" target="_blank" rel="noopener noreferrer">[GitHub]</a></span></div>
             </div>
           </div>
 
