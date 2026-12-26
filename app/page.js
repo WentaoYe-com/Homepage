@@ -190,6 +190,11 @@ export default function Home() {
               <div className="pub-title">Who are the celebrities? Identifying vital users on Sina Weibo microblogging network.</div>
               <div className="pub-venue">Knowledge-Based Systems, 231, 107438 (2021). <span className="pub-status badge-published">Published</span></div>
             </div>
+            <div className="pub-item">
+              <div className="pub-authors">Sun, H., Wang, J., & Ye, W.</div>
+              <div className="pub-title">A data augmentation-based evaluation system for regional direct economic losses of storm surge disasters.</div>
+              <div className="pub-venue">International Journal of Environmental Research and Public Health, 18(6), 2918 (2021). <span className="pub-status badge-published">Published</span></div>
+            </div>
           </div>
 
           <div className="pub-category">
